@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#161616">
+<title>NROS Open · Дизайн-ревью</title><style>
+@font-face { font-family: "IBM Plex Sans"; src: url("./assets/IBMPlexSans-400-Di-PYkDk.woff2") format("woff2"); font-display: swap; }
+* { box-sizing: border-box; }
+:root { color-scheme: dark; font: 16px/1.5 "IBM Plex Sans", system-ui, sans-serif; background:#161616; color:#f4f4f4; }
+body { margin: 0; min-height: 100vh; }
+main { width: min(100% - 32px, 920px); margin: 0 auto; padding: 48px 0; }
+header { border-bottom: 1px solid #525252; padding-bottom: 20px; }
+h1 { margin: 0 0 8px; font-size: clamp(24px, 4vw, 36px); font-weight: 400; }
+p { margin: 0; color: #c6c6c6; }
+ul { list-style: none; padding: 0; margin: 24px 0; display: grid; gap: 1px; border: 1px solid #393939; background:#393939; }
+li { background: #262626; }
+a { display: grid; grid-template-columns: 90px minmax(0, 1fr) 24px; align-items: center; gap: 16px; padding: 14px 16px; color: inherit; text-decoration: none; min-height: 76px; }
+a:hover { background:#333333; }
+a:focus-visible { outline: 2px solid #f4f4f4; outline-offset: -2px; }
+.swatches { border: 1px solid #6f6f6f; display: grid; grid-template-columns: repeat(3, 1fr); height: 28px; }
+.swatches i { display: block; background: var(--swatch); }
+a strong, a small { display: block; }
+a strong { font-weight: 600; }
+a small { color: #c6c6c6; }
+.arrow { color: #78a9ff; }
+@media (max-width: 470px) { main { padding: 32px 0; } a { grid-template-columns: 42px minmax(0, 1fr) 12px; gap: 12px; } }
+</style></head>
+<body><main><header><h1>NROS Open · Дизайн-ревью</h1>
+<p>Пять вариантов одного рабочего пространства. На каждой карте откройте «Демо-результат», чтобы сравнить инспектор, аналитику и временную шкалу.</p></header>
+<ul><li><a href="./optimiser/"><span class="swatches" aria-hidden="true"><i style="--swatch:#161616"></i><i style="--swatch:#262626"></i><i style="--swatch:#0f62fe"></i></span>
+<span><strong>Optimiser</strong><small>Carbon g100, компактная навигация, правый инспектор.</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="./atlas/"><span class="swatches" aria-hidden="true"><i style="--swatch:#f3f6f5"></i><i style="--swatch:#d9e7e2"></i><i style="--swatch:#0b6d64"></i></span>
+<span><strong>Atlas</strong><small>Светлая картография и панель слоёв слева.</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="./studio/"><span class="swatches" aria-hidden="true"><i style="--swatch:#f5f0e5"></i><i style="--swatch:#e4e6d3"></i><i style="--swatch:#3d6348"></i></span>
+<span><strong>Studio</strong><small>Бумажная палитра и плавающая панель исследования.</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="./night/"><span class="swatches" aria-hidden="true"><i style="--swatch:#0c172d"></i><i style="--swatch:#12243c"></i><i style="--swatch:#58c8e8"></i></span>
+<span><strong>Night</strong><small>Ночная картография и горизонтальная навигация.</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="./command/"><span class="swatches" aria-hidden="true"><i style="--swatch:#1a1815"></i><i style="--swatch:#2a2520"></i><i style="--swatch:#edac58"></i></span>
+<span><strong>Command</strong><small>Обзорная станция с раскрытым навигатором и янтарными акцентами.</small></span><span class="arrow" aria-hidden="true">→</span></a></li></ul>
+<p>Картография OpenStreetMap. Локации и результаты в демонстрации синтетические. Реестр PIMS можно импортировать через меню «Файл».</p>
+</main></body></html>
